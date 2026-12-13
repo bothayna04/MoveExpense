@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+config/local.php
+uploads/
+assets/uploads/*
+!assets/uploads/css/
+!assets/uploads/css/style.css
+*.log
+*.sqlite
+*.dump
+*.bak
+.DS_Store

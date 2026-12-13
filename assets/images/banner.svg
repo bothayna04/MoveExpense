@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">MoveExpense — Travel Expense Management</title><desc id="desc">Pastel pink, lavender and mint engineering portfolio banner with receipt and travel motifs.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#FBE4ED"/><stop offset=".52" stop-color="#E9DDF5"/><stop offset="1" stop-color="#DBF0E7"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#927AA8" stroke-opacity=".085"/></pattern></defs>
+<rect width="1200" height="310" rx="18" fill="url(#bg)"/><rect width="1200" height="310" rx="18" fill="url(#grid)"/>
+<rect x="60" y="46" width="6" height="218" rx="3" fill="#B781A5"/>
+<text x="91" y="83" fill="#7B5679" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+<text x="88" y="154" fill="#49324F" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="700">MoveExpense</text>
+<text x="93" y="199" fill="#655176" font-family="Arial,Helvetica,sans-serif" font-size="25">Travel expense management system</text>
+<text x="93" y="244" fill="#795779" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="1.5">PHP  /  MYSQL  /  BOOTSTRAP</text>
+<circle cx="980" cy="156" r="125" fill="none" stroke="#AE93BA" stroke-opacity=".22" stroke-width="2"/><circle cx="980" cy="156" r="94" fill="none" stroke="#AE93BA" stroke-opacity=".26" stroke-width="2"/>
+<g stroke="#9074A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="842" y="88" width="126" height="111" rx="16" fill="#F7E1EA"/><path d="M873 88V76q0-10 10-10h44q10 0 10 10v12" fill="none"/><path d="M843 130q63 30 124 0" fill="none"/><rect x="896" y="129" width="19" height="15" rx="3" fill="#DFCEE8"/><path d="M996 77h86v154l-14-9-14 9-14-9-14 9-15-9-15 9z" fill="#E9F6EF"/><path d="M1013 116h52m-52 23h52m-52 23h35" fill="none"/><circle cx="1065" cy="191" r="19" fill="#D9EDE2"/><path d="m1055 191 7 7 13-16" fill="none"/></g>
+<path d="M1112 52v20m-10-10h20M790 215v16m-8-8h16" stroke="#B986AC" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
